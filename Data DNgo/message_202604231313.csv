@@ -1,0 +1,6 @@
+"message_id","conversation_id","sender_id","sender_type","message_text","image_url","is_read","sent_at"
+2,b7dbea1a-5,NDFBB7,buyer,"hết rồi, mai mua nữa nha",,true,2026-04-11 09:57:50.419
+4,b7dbea1a-5,NDFBB7,buyer,Còn nha bạn,,true,2026-04-13 13:57:52.848
+1,b7dbea1a-5,NDVJN9,buyer,"chào bạn, còn cá không",,true,2026-04-11 09:55:52.840
+3,b7dbea1a-5,NDVJN9,buyer,z còn thịt kh,,true,2026-04-11 10:15:51.706
+5,b7dbea1a-5,NDVJN9,buyer,"Hôm nay có giảm giá, bạn mua không",string,false,2026-04-22 14:12:51.050

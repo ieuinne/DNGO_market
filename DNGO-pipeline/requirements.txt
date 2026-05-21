@@ -1,0 +1,9 @@
+pandas
+psycopg2-binary
+sqlalchemy
+requests
+beautifulsoup4
+paramiko
+Pillow
+python-dotenv
+lxml

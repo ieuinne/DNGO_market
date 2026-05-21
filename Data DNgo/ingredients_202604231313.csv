@@ -1,0 +1,961 @@
+"ingredient_id","ingredient_name","category_id"
+NL1,Phi lê cá ngừ,N01
+NL1001,Rau dền cơm,N08
+NL1002,Rau sam,N08
+NL2973,Thì là,N08
+NL1005,Rau má,N08
+NL62027,Tôm sú lạnh,N04
+NL1007,Cà hộp,N02
+NL1017,bia,N02
+NL1028,Thịt ức vịt,N14
+NL1030,Thịt bò,N13
+NL1035,Thịt gà,N06
+NL1036,Nấm tuyết khô,N08
+NL1040,Mắm nêm,N19
+NL1041,Thịt ốc lác,N17
+NL1049,Tàu hũ ki,N02
+NL1052,Tôm vột vỏ,N04
+NL1054,Rượu,N02
+NL1056,Bắp hạt lon,N02
+NL106,Rau mồng tơi,N08
+NL1120,Nấm bạch linh,N08
+NL74203,Ketchup,N02
+NL107,Mực ống,N07
+NL99214,Mè,N02
+NL1164,Cam,N02
+NL1075,Đùi vịt góc tư,N14
+NL1140,Caramel,N19
+NL1145,Ngò rí,N18
+NL108,Tôm đất nhỏ,N04
+NL12736,Bột mì,N02
+NL1186,Sữa tươi fullcream,N02
+NL1162,Thịt thăn heo,N09
+NL127,Tỏi,N19
+NL1259,Thịt thăn heo,N09
+NL2867,Rau húng láng,N08
+NL1012,Thịt má đùi gà,N06
+NL0000,Không có,N02
+NL1098,thính,N19
+NL1043,Nước màu dừa,N19
+NL1092,Rau đắng,N08
+NL119,Hành tím,N19
+NL1006,Thịt nạc lưng,N09
+NL10723,Thịt xay,N09
+NL1828,Bao tử,N09
+NL1174,Thịt ba rọi chay,N09
+NL1067,Bánh đúc,N10
+NL1102,Bún gạo khô,N10
+NL1109,Tương bần,N10
+NL55121,Nnaise vị nguyên bản,N02
+NL1148,Sầu riêng,N22
+NL1105,Thịt đùi heo,N09
+NL1127,Thanh long,N22
+NL25119,Mì ý,N02
+NL111,Nước cốt dừa,N02
+NL848,Táo,N22
+NL1133,Chôm chôm,N22
+NL1292,Thịt bò bắp hoa,N13
+NL1152,Bưởi,N22
+NL1395,Bột mỳ,N02
+NL150,Tôm sú,N04
+NL1119,Mì khô,N02
+NL112,Gạo lứt,N12
+NL170,Mực,N07
+NL1122,Óc heo,N09
+NL69081,Cá hồi,N01
+NL53390,Bắp hạt,N02
+NL91566,Bơ lạt,N02
+NL3091,Muối tôm,N19
+NL528,Bánh mì sandwich,N16
+NL65860,Má đùi gà rút xương,N06
+NL1094,Tôm chay,N23
+NL85567,Cà rốt tỉa hoa,N03
+NL95057,Đậu hà lan trái dọc làm,N02
+NL63138,Củ sâm đất,N03
+NL114,Hạt sen,N02
+NL1355,bắp,N05
+NL1190,Mực khô,N07
+NL1144,Miến dong,N10
+NL1003,Ngọn bí,N08
+NL1091,Lá giang,N08
+NL1004,Rau bồ ngót,N08
+NL1057,Đậu Hà Lan,N03
+NL1011,Chem chép,N17
+NL17469,Nước dùng gà,N06
+NL1025,Nghêu,N17
+NL1153,Bơ trái,N22
+NL103,Thịt ếch,N11
+NL1033,Thịt nguội,N09
+NL1130,Rau cần,N08
+NL98584,Tiêu,N02
+NL1104,Càng cua,N21
+NL1138,Hải sâm,N17
+NL1151,Thịt heo,N09
+NL86479,Hạt nêm ngon gà,N06
+NL77986,Bông cải xanh,N02
+NL1155,Bột gạo,N12
+NL1022,Sò điệp,N17
+NL1159,Thịt vịt,N14
+NL116,Sữa tươi không đường,N02
+NL1160,Nhộng,N02
+NL1161,Đậu đen,N02
+NL65989,Hành tây,N02
+NL1165,Gà góc tư,N06
+NL76626,Nước dừa,N02
+NL97822,Hạt nêm ngon heo,N09
+NL75467,Cá nục làm sạch,N01
+NL117,Bắp bò,N13
+NL1170,Kiệu chua,N02
+NL89863,Thịt ba rọi cỡ ngón tay,N02
+NL1172,sữa tươi có đường,N02
+NL32782,Thơm dày,N02
+NL34004,Mía lau khoảng vừa nồi,N02
+NL29835,Thịt hàu làm sạch,N02
+NL90392,Cải bẹ xanh . để riêng phần cọng và lá,N02
+NL22448,Gừng sợi,N02
+NL1178,Mì gói,N02
+NL1179,Măng khô,N02
+NL39925,Hành ngò,N02
+NL17980,Thịt bò phi lê,N13
+NL10512,Cần ta,N02
+NL23116,Nước tương phú sĩ,N02
+NL76671,Bao rô,N02
+NL92426,Bánh xếp kiểu nhật gyoza dùng nồi không dầu nhân thịt gà và rau,N06
+NL1189,Mực ống làm sạch,N07
+NL73920,Ớt chuông trái nhỏ que,N02
+NL66099,Hành tây múi cau nhỏ,N02
+NL1083,Muối tôm,N04
+NL1081,Đuôi bò,N13
+NL1103,Giò heo,N09
+NL73757,Tỏi vạt đầu,N02
+NL90540,Naise,N02
+NL1187,Nước cốt dừa,N19
+NL1129,Thịt vịt quay,N02
+NL63662,Chanh nước cốt,N02
+NL23227,Nước cốt chanh,N02
+NL66389,Gà má đùi gà rút xương,N06
+NL53202,Hành tỏi,N02
+NL90135,Thịt thăn bê từng dày,N02
+NL68822,Bánh tg cuốn mè xịt nước,N02
+NL121,Tắc,N19
+NL1195,Dẻ sụn heo,N09
+NLQD01,Phi van chuyen,N02
+NL1241,Sườn chay,N23
+NL1222,Konnyaku,N02
+NL1230,Trà sữa,N02
+NL124,Vani,N19
+NL1324,Màu điều,N19
+NL1340,Thịt nạc vai,N09
+NL1251,Việt quất,N05
+NL1343,Chuối,N22
+NL84609,Xà lách nguyên lá,N02
+NL1244,Chanh dây,N05
+NL77974,Dưa leo thành,N02
+NL132,Dứa,N05
+NL1208,Chim cút,N06
+NL1206,Nha đam,N08
+NL1207,Cải cầu vồng,N08
+NL1217,Mận đỏ,N22
+NL1224,Cải mầm,N08
+NL133,Phúc bồn tử,N22
+NL1227,Trân châu khô,N02
+NL1293,Bò viên,N02
+NL1229,Creamcheese,N02
+NL80738,Thơm chín,N02
+NL93422,Rau thơm các loại có thêm lá sá xị,N08
+NL18900,Mè bể thơm rồi bể,N02
+NL1235,Mơ đóng hộp,N02
+NL10490,Nước gừng,N02
+NL75149,Nước tương phú sĩ giảm muối,N02
+NL37410,Dầu mè,N02
+NL46938,Ớt bột hàn quốc,N02
+NL90221,Lươn đã rút xương chọn lươn bụng lưng nâu,N02
+NL81819,Bỏ xương. tùy theo hôm thử có lươn bao mà,N02
+NL15270,Bí,N02
+NL1247,Chân gà,N06
+NL83283,Cải bó xôi,N02
+NL1249,Giò thủ,N02
+NL39804,Rong biển sấy loại nhỏ nhỏ cơm có mè,N02
+NL58477,Dầu oliu,N02
+NL93720,Quick bột tẩm khô giòn,N02
+NL50263,Tương cà,N02
+NL1255,Tóc tiên,N02
+NL57288,Nui hình trái tim chín. giữ lại nước nui,N02
+NL51213,Thịt cua khử mùi nếu cần bằng cách trụng qua nước sôi có thêm chút rượu,N02
+NL37295,Với ít tiêu xay,N02
+NL26974,Tôm sú chín,N04
+NL38363,Lột vỏ còn lại thịt tôm,N04
+NL71555,Cà chua beef nhỏ chọn cà chua chín,N05
+NL1261,Thịt heo nạc dăm,N09
+NL33962,Cần tây hạt lựu nhớ tước bỏ cọng xơ trước khi,N02
+NL86332,Nấm đùi gà hạt lựu,N06
+NL86003,Lá oregano khô,N02
+NL98685,Cà past,N02
+NL1268,Nấm đùi gà nhỏ,N06
+NL60071,Táo khô táo sạch,N02
+NL14439,Trùng hạ thảo trùng hạ thảo,N02
+NL46579,Nấm tuyết nhĩ nấm tuyết sau khi nở nhỏ,N08
+NL1272,Nấm mỡ,N08
+NL1276,Đậu hũ trắng vuông,N02
+NL67290,Nhựa đào nở trước,N02
+NL1213,Phô mai,N02
+NL62465,Kỷ tử,N02
+NL20968,Hạt chia hạt chia nở,N02
+NL72894,Đường phèn,N02
+NL69854,Blendy,N02
+NL78540,Ống vani,N02
+NL34175,Trà tim sen gừng táo blendy,N02
+NL86890,Thịt thăn bê dày,N02
+NL45178,Cà chua bi,N05
+NL60752,Lá rau húng lủi,N08
+NL1290,Bông cải,N02
+NL1291,Thịt bò nạm,N13
+NL89671,Nước chanh,N02
+NL30833,Dầu hướng dương,N02
+NL1294,Hạt chia,N02
+NL1295,Bột trứng custard,N02
+NL51688,Muối hồng,N02
+NL18955,Cá cơm than làm sạch bỏ đầu,N01
+NL14391,Ruột cá. qua nước muối,N01
+NL57930,Bột cà ri múc vun xíu,N02
+NL130,Nấm rơm,N08
+NL1300,bún nưa shirataki,N10
+NL45576,Trứng,N02
+NL21294,Đường thốt nốt,N02
+NL12978,Bột năng hòa với nước lọc,N02
+NL18655,Ớt nhỏ,N02
+NL43530,Thăn lưng bò chọn thịt nguyên,N13
+NL26939,Không bị rách để lạng thành,N02
+NL61012,Trứng cút lột vỏ,N02
+NL50607,Thơm vài rẽ quạt t trí còn lại nhỏ lượng nhiều hơn,N02
+NL131,Nước dừa tươi,N02
+NL91042,Cà rốt que vừa khoảng sao cho cuộn không bị mập quá,N03
+NL51645,Cà chua bi đôi,N05
+NL89038,Hành tây múi cau,N02
+NL75768,Dầu hào,N02
+NL65165,Nước hành tỏi,N02
+NL1317,Nem chua chay,N02
+NL28864,Sả đập giập,N02
+NL13977,Nấm đùi gà nấm cây que như măng tây,N06
+NL17475,Chả lụa chay que như măng tây,N02
+NL43494,Củ sắn que như măng tây,N03
+NL75259,Húng láng,N02
+NL57069,Bông hẹ một ít,N02
+NL58580,Dưa gừng tự làm hoặc mua loại không màu,N02
+NL54894,Rồi chần sơ,N02
+NL25054,Tàu hủ ky lá bẻ,N02
+NL95828,Hạt nêm ngon nấm,N08
+NL79368,Trứng cá chuồn,N01
+NL66670,Bánh tg bò bía vỏ bánh tg cuốn chả giò pastry,N13
+NL68928,Hạt nêm ngon,N02
+NL12908,Cơm dẻo,N02
+NL94042,Thịt ba rọi xông khói,N02
+NL51807,Bông heo,N09
+NL16158,Quick bột giòn,N02
+NL54709,Gừng củ,N03
+NL83664,Wasabi,N02
+NL10145,Cá nâu . làm sạch,N01
+NL37179,Bỏ ruột. qua nước muối,N02
+NL41982,Cà chua chín múi cau,N05
+NL24599,Thơm rẽ quạt,N02
+NL29699,Dưa cải chua chỉ lấy cọng,N02
+NL1344,Tinh dầu chuối,N02
+NL1349,Khuôn hình ngôi sao,N02
+NL1353,Khoai sọ,N03
+NL1433,Khoai tây tím,N03
+NL1523,Giấm gạo,N19
+NL1440,Chả chay,N23
+NL1477,thịt bò chay,N23
+NL1460,Rễ thì là,N19
+NL1462,Phèn chua,N19
+NL1499,Hải sâm chay,N23
+NL1429,Sụn heo,N09
+NL136,Cánh gà,N06
+NL42156,Mỡ tóp mỡ,N02
+NL1366,Bún sợi to,N10
+NL23073,Cần tàu,N02
+NL1373,Ngưu bàng,N02
+NL1374,Củ cải muối,N03
+NL1356,bí đao,N05
+NL1378,Yến mạch,N02
+NL1381,Bột baking soda,N02
+NL1382,Bún mè đen loại khô,N10
+NL1384,Bột báng,N02
+NL1357,su su,N05
+NL1410,Chanh ̉,N05
+NL1449,Rong biển,N08
+NL1475,Đậu rồng,N08
+NL1490,Đậu cove,N08
+NL151,Đậu bắp,N08
+NL1467,tiêu sọ,N19
+NL1472,tiêu đen,N19
+NL1484,Giấm,N19
+NL1494,Mỡ hành,N19
+NL1455,Ba rọi rút sườn,N09
+NL1396,Mứt dâu tây,N02
+NL1397,Thịt đùi ếch,N11
+NL1466,Thịt ba chỉ quay,N09
+NL1369,Quýt ngọt,N22
+NL1511,Đu đủ,N22
+NL1489,Thịt bê thui,N13
+NL1368,Cua biển,N21
+NL1434,Trứng vịt muối,N02
+NL1405,Bột bánh cuốn,N02
+NL1406,Lòng vịt,N14
+NL31944,Ớt đập giập,N02
+NL61601,Cá hồi phi lê không da,N01
+NL53306,Đậu hà lan trái cuống,N02
+NL59931,Snack tôm loại hanami của,N04
+NL74542,Húng lủi,N02
+NL93668,Nước dùng rau củ,N03
+NL1415,bột ớt paprika,N02
+NL23673,Hạt sen sẵn,N02
+NL36773,Lá rau chùm ngây lá không cọng,N08
+NL88188,Bột sắn dây,N02
+NL85970,Bắp hạt đã,N02
+NL41489,Sườn bò chặt khúc . chần sôi có pha rượu,N13
+NL68101,Bông bí,N02
+NL16840,Kèo nèo,N02
+NL18517,Bắp chuối,N02
+NL29601,Nấm đùi gà,N06
+NL97112,Bắp bò hoa,N13
+NL1435,Chả Huế cây,N02
+NL86050,Rau om,N08
+NL32145,Tàu hũ ky cỡ bàn tay,N02
+NL13944,Thịt cua,N02
+NL67882,Măng tây tước vỏ,N02
+NL18952,Cà rốt tỉa khoanh dày,N03
+NL1441,Nước ngọt Coca,N02
+NL50015,Cần tây xéo,N02
+NL95624,Phô mai hương trứng muối,N02
+NL37493,Thịt bò file,N13
+NL51550,Thơm,N02
+NL95919,Táo vỏ,N02
+NL19116,Lê,N02
+NL145,Đậu hũ,N02
+NL59539,Bánh mì crouns bánh mì sandwich vuông,N16
+NL52382,Bằng nồi không dầu,N02
+NL1452,rau tiến vua khô,N08
+NL58917,Lá hương thảo,N02
+NL27235,Phile cá điêu hồng,N01
+NL26952,Bí nhỏ,N02
+NL85187,Hành tây tím khoanh tròn,N02
+NL91541,Khoai lang loại ruột cam,N02
+NL19851,Quick bột tẩm khô,N02
+NL72534,Lá chanh bắc lá chúc,N02
+NL38311,Bánh tg bò bía,N13
+NL13327,Khoai môn cao,N02
+NL39953,Đậu hủ bi sẵn,N02
+NL88910,Táo khô nhỏ,N02
+NL13409,Rong biển mềm,N02
+NL64540,Sa tế,N02
+NL36745,Cải bẹ xanh,N02
+NL74524,Hạt nêm nấm,N08
+NL32892,Nước chao,N02
+NL94808,Lá chanh băm,N19
+NL37534,Nước mắm ngon,N19
+NL12159,Hành tỏi băm,N19
+NL44308,Rượu trắng,N19
+NL45529,Hạt nêm ajingon nấm,N19
+NL74634,Sả cây,N19
+NL84729,Hạt nêm ajingon heo,N19
+NL1486,Tổ ong bò,N13
+NL1492,Dưa gừng,N02
+NL1493,Mỡ chài,N02
+NL14996,Đậu đỏ khô,N02
+NL1500,Hạt điều,N02
+NL1505,Ruốc tươi,N02
+NL1524,Heo quay,N09
+NL1546,Khoai tây bi,N03
+NL1658,Khoai mỡ,N03
+NL1685,Nấm bạch tuyết,N08
+NL1106,Đường,N19
+NL3096,Nước mắm,N19
+NL1669,Táo,N02
+NL15,Ớt,N19
+NL1567,Bơ đậu phộng,N02
+NL1552,Củ riềng,N19
+NL1686,Viên thả lẩu,N02
+NL1540,rau lang,N08
+NL1563,Tương ớt Hàn Quốc,N19
+NL1548,sữa bột,N02
+NL1615,Dầu salad,N19
+NL162,Sả,N19
+NL1677,Dầu ớt,N19
+NL17,Bột canh,N19
+NL1619,Cà chua bi ̉,N05
+NL1627,Trái sung khô,N05
+NL16,Hành phi,N19
+NL1670,Me chín,N05
+NL1551,Bồ câu,N06
+NL160,Ngò gai,N08
+NL1554,Lá mè,N08
+NL1656,Bánh canh bột gạo,N10
+NL1572,Lá me đất,N08
+NL1598,Mía,N22
+NL1575,Đậu đũa,N08
+NL1602,Ngồng tỏi,N08
+NL158,Bún tàu,N10
+NL1628,Rong biểm wakame,N08
+NL1630,Đọt su su,N08
+NL1585,Ốc cà na,N17
+NL1635,Nụ bí giống Nhật,N08
+NL1701,Lá cách,N08
+NL1589,hạt bí,N02
+NL1530,Thịt dê,N13
+NL1590,hạt dưa,N02
+NL1550,bột bò kho,N02
+NL1597,Thịt đầu heo,N09
+NL1549,cà chua hộp,N02
+NL1580,Bột rau câu jelly,N02
+NL1604,Trứng Bắc Thảo,N02
+NL1608,Ốc hương,N17
+NL1609,Ốc giác,N17
+NL161,Đậu phộng,N02
+NL1610,Nước soda,N02
+NL1616,Bột há cảo,N02
+NL1625,Hoa Thanh long khô,N02
+NL1632,Ruốc khô,N02
+NL165,Tăm ghim,N02
+NL1652,siro dâu,N02
+NL1661,Bánh mì burger,N16
+NL1668,Thịt lươn,N02
+NL1674,Thịt bắp đùi heo,N09
+NL1676,Sườn bò,N13
+NL1679,Nấm nút,N08
+NL1683,Phô mai,N02
+NL1704,Rau húng lũi,N08
+NL1792,Bánh mì sandwich,N02
+NL1788,Lá chuối,N08
+NL171,Nấm kim châm,N08
+NL1797,Rau thì là,N08
+NL1751,Tép mỡ chay,N23
+NL1754,Cải rổ,N08
+NL1831,Lá cẩm,N08
+NL187,Lá lốt,N08
+NL1817,Thit nguội chay,N23
+NL1764,Gạo,N12
+NL174,Nấm hương,N08
+NL1734,Bột demiglace,N02
+NL1748,Cà pháo,N05
+NL1763,Gấc,N05
+NL1846,Quả sấu,N05
+NL1742,Bột bánh bao,N02
+NL172,lá chúc,N08
+NL1709,Tương đỏ,N19
+NL1716,Tương đậu nành,N19
+NL1747,Mắm bò hóc,N19
+NL1776,nước nắm,N19
+NL179,Tương hột,N19
+NL1863,Tương cà chua,N19
+NL1864,Mỳ Ý,N10
+NL1756,Chả lụa,N02
+NL1702,Lê Hàn quốc,N22
+NL1703,Thịt bê,N13
+NL176,ngò rí,N02
+NL1773,Cua đồng,N21
+NL1761,khoai tây cây đông lạnh,N02
+NL1762,Lá sách bò,N13
+NL1772,Bánh đa đỏ,N02
+NL1775,rau kinh giới,N08
+NL1779,Mắm tép chua,N02
+NL1780,Dưa kiệu,N02
+NL1781,Nui ống,N02
+NL1784,Đuôi heo,N09
+NL1786,Củ kiệu,N03
+NL1789,dây lạt,N02
+NL1796,Ô liu đen,N02
+NL1807,Gạo nếp,N12
+NL1812,Patê,N02
+NL1815,Hoành thánh,N02
+NL1818,Hoa sen,N02
+NL1821,Nui sao,N02
+NL1825,Bông atiso,N02
+NL1827,Rau đay,N08
+NL1834,Gạo tẻ,N12
+NL1861,Ốc mỡ,N17
+NL1880,Canh chua bông thiên lý,N08
+NL1892,Trà đào cam sả,N02
+NL1893,Đào hộp,N02
+NL1994,Bánh chưng,N02
+NL1935,Bông điên điển,N08
+NL1886,Bầu,N02
+NL2024,Lá nhàu,N08
+NL1874,Mề gà,N06
+NL189,Thịt ba chỉ,N02
+NL1923,Khoai mài,N03
+NL1951,Quả tầm bóp chín,N03
+NL1895,Đá viên,N02
+NL198,Khoai lang tím,N03
+NL1903,Hem chay,N23
+NL197,Măng tây,N08
+NL190,Mè đen,N02
+NL1901,Kem vani,N02
+NL1902,Syrup socola,N02
+NL1887,Kho quẹt,N19
+NL1905,Mẹt tre,N02
+NL19,Dưa gang muối chua,N19
+NL20,Cà chua,N05
+NL1914,Củ hồi,N19
+NL1928,Bột ớt Hàn Quốc,N19
+NL1926,Thịt má heo,N09
+NL193,đinh hương,N19
+NL195,Mật ong,N19
+NL1989,Kỷ tử đỏ khô,N19
+NL2026,Bánh quẩy,N10
+NL2023,Hàu sữa,N17
+NL1943,Sụn gà,N06
+NL199,Kem tươi,N02
+NL1993,Hoa cúc khô,N02
+NL1999,Bột cajun,N02
+NL200,Hạt dẻ cười,N02
+NL2012,Hoa tiêu,N02
+NL2022,Nhãn nhục khô,N02
+NL2028,Bột bánh khọt,N02
+NL203,Thanh cua,N02
+NL2038,Bia đen,N02
+NL2142,Cầy tây,N08
+NL2154,lá mơ,N08
+NL219,Củ năng,N03
+NL217,Bột nếp,N02
+NL2055,Sữa tiệt trùng không đường,N02
+NL2052,Thịt cổ heo,N09
+NL2047,Bột pancake,N02
+NL2102,Trái cây sấy khô,N02
+NL216,Giò sống chay,N23
+NL2137,Táo tàu khô,N05
+NL2083,Bí sữa vàng,N05
+NL2117,Ớt Ba Tri,N19
+NL2185,Tương đậu Hàn Quốc,N19
+NL2163,Phèo,N09
+NL2097,Thịt má đùi,N09
+NL209,Bánh phồng tôm,N10
+NL2181,Mì khoai tây,N10
+NL2060,Dưa hấu không hạt,N22
+NL210,Dâu tây,N22
+NL2159,Củ hủ dừa,N02
+NL2075,Dừa nạo sấy,N02
+NL2093,Tiểu hồi,N02
+NL2107,Tim bò,N13
+NL2109,Nấm các loại rơm,N08
+NL212,Gan heo,N09
+NL2123,Rau cải ngồng,N08
+NL2144,Bánh đa nem,N02
+NL2160,Váng đậu tươi,N02
+NL226,Cà phê,N02
+NL2326,Khoai từ,N03
+NL2255,Thịt ba chỉ bò,N13
+NL2216,Bột socola,N02
+NL2245,Gà chay,N23
+NL2228,Lá é,N08
+NL2282,dầu hàu chay,N23
+NL2234,Tép,N04
+NL2199,Cà bát,N05
+NL229,Bắp mỹ,N05
+NL2308,hoa bí,N08
+NL2227,giấm tiều,N19
+NL2211,Hạt đác tươi,N02
+NL2273,Nghệ,N19
+NL2286,muối ớt,N19
+NL2292,Dầu phi hành,N19
+NL2201,Thịt nách,N09
+NL2224,Dưa lưới,N22
+NL2279,Dưa hấu,N22
+NL2318,Ghẹ,N21
+NL2237,Vẹm đông lạnh,N17
+NL2297,Sò huyết,N17
+NL2347,Hàu,N17
+NL2252,Da bò bía,N02
+NL2206,Trứng vịt lộn,N02
+NL2239,Rong biển bột,N02
+NL224,Cream cheese,N02
+NL225,Gelatin,N02
+NL2266,Sườn heo,N09
+NL2278,Lá húng chanh,N02
+NL2301,Thịt gà quay,N06
+NL2303,Thịt mực chay,N07
+NL2305,Rong biển khô,N02
+NL232,Sữa đậu nành không đường,N02
+NL2325,Cháo gói,N02
+NL2331,Ốc bươu,N17
+NL2337,Sá sùng,N02
+NL2349,Mũi heo,N09
+NL2500,Lá cóc,N08
+NL24,Su hào,N03
+NL2480,Thịt chay,N23
+NL2355,Ốc biển,N17
+NL241,Mì căn,N23
+NL2415,Súp phở chay,N23
+NL2504,Lá gừng,N08
+NL2364,Chả tôm,N04
+NL2369,Chả quế,N02
+NL2395,Mắm sặc,N19
+NL236,Gừng,N19
+NL250,Ngũ vị hương,N19
+NL2510,sa tế ớt,N19
+NL2372,Thịt ba rọi muối,N09
+NL2457,Mì linguine,N10
+NL2488,Dưa hường,N22
+NL2363,Nếp bún thơm,N12
+NL2396,Ngãi bún,N10
+NL2404,Bồn bồn tươi,N02
+NL2409,Khuôn tròn bánh flan,N02
+NL2413,Dưa chuột muối chua,N02
+NL2417,than,N02
+NL2426,Syrup đào,N02
+NL2430,Đậu trắng lon,N02
+NL2431,Đậu gà lon,N06
+NL245,bột bắp,N02
+NL2454,Tai chua,N02
+NL2464,Hồng sâm,N02
+NL2477,Bột nở,N02
+NL2491,bột cam thảo,N02
+NL2492,bột sa cương,N02
+NL2494,Thịt gân bò,N13
+NL2495,Bồn bồn muối chua,N02
+NL25,Bánh pía tươi,N02
+NL243,Nấm đông cô,N08
+NL2559,Rau củ đông lạnh,N03
+NL2515,Mứt dâu tằm,N02
+NL257,Khoai mỡ tím,N03
+NL2595,Đọt khổ qua,N08
+NL2582,Củ cải đỏ,N03
+NL262,Khoai tây,N03
+NL252,Bí Nhật,N05
+NL263,Quả dành dành,N05
+NL2657,Ngọc kê,N06
+NL2629,Lá mắc mật,N08
+NL2529,giấy thấm dầu,N02
+NL2577,Mì Efu,N10
+NL2572,Trái lê,N22
+NL2544,Tôm viên,N02
+NL26,Trứng gà,N02
+NL2535,Cải muối,N02
+NL254,Đậu bi,N02
+NL2542,Nhãn khô Hưng Yên,N02
+NL2545,Cơm cháy,N02
+NL2557,Hoa đậu biếc khô,N02
+NL258,Tóp mỡ,N02
+NL2584,Gan gà,N06
+NL2587,Hạt mù tạt,N02
+NL261,Cật heo,N09
+NL2615,Kẹo cốm màu,N02
+NL2650,Lưỡi heo to,N09
+NL2662,Mứt phúc bồn tử,N02
+NL2664,Dừa nạo sợi,N02
+NL2808,Nấm tràm,N08
+NL2741,Bí đỏ baby,N05
+NL2729,Bạch tuộc,N15
+NL2676,Bột hạnh nhân,N02
+NL2763,Trái vả,N05
+NL2684,Lá Chùm ngây,N08
+NL277,Lá chanh,N08
+NL2803,Cọng Tỏi,N08
+NL2782,Dầu đậu nành,N19
+NL2792,Bánh phở khô,N10
+NL2815,Măng cụt,N22
+NL2735,Thịt đùi dê,N13
+NL2686,Phổ tai khô,N02
+NL2730,Càng ghẹ,N21
+NL2824,Ba khía,N21
+NL2690,Hạt óc chó,N02
+NL2768,Bánh mỳ burger đen,N16
+NL273,Trứng vịt,N02
+NL2804,Bánh đa tôm,N02
+NL28130,Bánh xếp gyoza,N02
+NL2702,Hạt é,N02
+NL2703,Sương sâm,N02
+NL2742,Bột matcha,N02
+NL2748,Dừa sấy,N02
+NL2752,Bánh quế,N02
+NL2769,Rau ngũ vị,N08
+NL2776,Sữa đậu nành,N02
+NL2790,Thịt đùi gà,N06
+NL280,Đế bánh pizza,N02
+NL2801,Bánh rô ti,N02
+NL2813,Thịt gà phi lê,N06
+NL2816,Sữa chua dâu,N02
+NL2822,Thanh tre,N02
+NL2827,Thịt chân giò,N02
+NL2831,Củ cải trắng khô,N03
+NL2834,Thơm sấy khô,N02
+NL29196,Cá hồi file,N01
+NL2779,Măng,N08
+NL2837,Đà điểu,N02
+NL2901,Thịt cua chay,N23
+NL2948,Nấm tràm,N08
+NL2929,Mỡ heo chay,N23
+NL29,Ngò tây,N08
+NL2886,Hoa kim châm,N08
+NL297,Khổ qua,N05
+NL2975,bắp non,N05
+NL2907,Rau cải thìa,N08
+NL2936,Lá đinh lăng,N08
+NL2972,đọt húng lìu,N08
+NL2976,rau kèo nèo,N08
+NL2987,Xà lách,N08
+NL2863,Nui nơ,N02
+NL2851,bột tẩm khô,N19
+NL2913,tinh dầu cà cuống,N19
+NL2977,tiêu xanh,N19
+NL3002,tương xí muội,N19
+NL2864,Hủ tiếu,N10
+NL2872,Nước vôi trong,N02
+NL2866,Nui khô,N10
+NL2941,Nho móng tay,N22
+NL2857,Trứng vịt bắc thảo,N02
+NL2887,Đậu thận loại đóng hộp,N02
+NL2888,Tôm bạc,N04
+NL2897,Chỉ cotton,N02
+NL2905,Bánh quy giòn,N02
+NL292,Lòng gà,N06
+NL2927,Thỏ,N02
+NL2930,hạnh nhân,N02
+NL2954,Sữa,N02
+NL2982,Mỡ hẹ,N18
+NL299,Rau mầm,N08
+NL2994,ớt xiêm xanh đỏ,N18
+NL3014,Xốt tabaco,N19
+NL3018,Ajiquick lẩu thái,N19
+NL3107,Phở chay,N23
+NL3108,Hạt nêm,N19
+NL3030,Khô cá cơm,N19
+NL3065,Dầu giấm,N19
+NL3022,Mù tạt xanh,N19
+NL3094,Ớt sừng,N19
+NL3160,Khô cá lóc tẩm,N02
+NL3025,Muối tiêu,N19
+NL3026,Dầu hẹ,N19
+NL3029,Ajiquick lẩu kim chi,N19
+NL3038,Xốt takoyaki,N19
+NL3040,Xốt dầu giấm,N19
+NL3050,Ajiquick thịt kho,N19
+NL3051,Ajiquick bún riêu cua,N19
+NL3058,Dầu ôliu,N19
+NL3060,Ajiquick phở bò,N19
+NL3061,Ajiquick cá kho riềng,N19
+NL3069,Xốt okonomoyaki,N19
+NL308,É tía,N02
+NL3081,Dầu mè,N19
+NL3083,Ớt paprika,N19
+NL3086,Xốt mận,N19
+NL3100,Ajiquick bún bò huế,N19
+NL3101,Dầu hào,N19
+NL3102,Tiêu lốp,N19
+NL3103,Ajiquick lẩu bò,N19
+NL3054,Tỏi băm,N19
+NL3125,Bột đinh hương,N19
+NL3129,Hắc xì dầu,N19
+NL3131,Ajiquick thịt kho tàu,N19
+NL3140,Dầu xà lách simply,N19
+NL3148,Hạt nêm chay,N19
+NL3149,Muối sấy,N19
+NL3155,Giấm táo,N19
+NL3159,Ajiquick lẩu đuôi bò,N19
+NL3156,Bột chiên giòn,N19
+NL3109,Xốt mayonnaise,N19
+NL3185,Bột chiên xù,N19
+NL395,Lá thyme (hương thảo),N08
+NL3179,Giấm bỗng,N19
+NL334,Lá ớt,N08
+NL337,Dưa leo,N05
+NL390,Cà tím,N05
+NL421,Sake,N05
+NL346,Rong nho,N08
+NL428,Bông cải trắng,N08
+NL372,Bắp cải,N08
+NL347,Bắp cải tím,N08
+NL409,Giá đậu nành,N08
+NL41,Hành boaro,N08
+NL3197,Ajiquick lẩu thập cẩm,N19
+NL3198,Xốt cà,N19
+NL328,Màu thực phẩm,N19
+NL397,Muối hồng Himalaya,N19
+NL322,Dầu ăn,N19
+NL3203,túi tam giác bắt kem,N20
+NL3212,Cốm xanh,N02
+NL342,Bột nghệ,N19
+NL3214,Mướp,N05
+NL419,Tương mè trắng,N19
+NL389,Thịt ba rọi,N09
+NL327,tăm,N02
+NL398,Giấy bạc,N02
+NL431,Khô bò,N02
+NL35030,Sữa chua Hy lạp,N02
+NL351,Rau tía tô,N08
+NL352,Nấm linh chi,N08
+NL353,Củ cải trắng,N03
+NL35506,Nấm lộc nhung,N08
+NL365,Bacon,N02
+NL366,Đậu nành Nhật,N02
+NL371,Bạch tuộc,N15
+NL392,Bao tử heo,N09
+NL393,Dồi trường,N02
+NL396,oregano,N02
+NL405,Ốc móng tay,N17
+NL416,Vang trắng,N02
+NL420,Mirin,N02
+NL425,Rau răm,N08
+NL4,Củ hành tây,N02
+NL505,Khoai mì,N03
+NL450,Ngũ cốc,N02
+NL566,Bánh tráng cuốn,N02
+NL55,Cà rốt,N03
+NL449,Sữa chua không đường,N02
+NL567,Khoai môn,N03
+NL568,Khoai lang,N03
+NL46,Hành lá,N19
+NL462,Vải đóng lon,N02
+NL463,Trà Vải hương Hoa Hồng Blendy,N02
+NL467,Tương ớt,N19
+NL470,Muối,N19
+NL472,Bột ngọt,N19
+NL473,Bún,N10
+NL476,Rau muống,N08
+NL512,Dừa,N05
+NL50,Cải thảo,N08
+NL500,Rau rừng,N08
+NL47898,Xúc xích,N02
+NL481,Dầu điều,N19
+NL486,Nước tương,N19
+NL480,Rau thơm,N08
+NL501,Tương đen,N19
+NL50341,Tương miso,N19
+NL553,Ớt bột,N19
+NL563,Mè trắng,N19
+NL580,Bột quế,N19
+NL544,Tôm càng,N21
+NL488,Rau cần nước,N08
+NL489,Cọng súng,N02
+NL461,Thạch rau câu dẻo,N02
+NL474,Chả bò,N02
+NL529,Trứng cút,N02
+NL493,Dưa cải,N02
+NL494,Thịt thăn bò,N13
+NL496,Bánh mì,N16
+NL508,Đậu ngự,N02
+NL509,Đậu đỏ,N02
+NL510,Đậu trắng,N02
+NL518,Bún khô,N10
+NL541,Bánh flan,N02
+NL542,Cơm rượu nếp cẩm,N02
+NL555,Topping cream,N02
+NL579,Socola hạt,N02
+NL591,Bột cacao,N02
+NL592,Kem béo whipping cream,N02
+NL564,Nước me,N02
+NL53,Nấm mèo,N08
+NL593,Nho khô,N02
+NL75454,Xá xíu,N19
+NL62143,Đậu hũ non,N23
+NL633,Chả lụa chay,N23
+NL691,nước mắm chay,N23
+NL646,Cà ri dầu,N19
+NL604,Củ nén,N03
+NL671,Dưa leo baby,N05
+NL610,Mắm linh,N02
+NL724,Khế,N05
+NL733,Bí ngòi,N05
+NL60,Cải chua,N08
+NL71043,Cải xoăn kale,N08
+NL748,Ngải cứu,N08
+NL624,Bông hẹ,N08
+NL652,Bột tỏi,N19
+NL653,bột hành,N19
+NL7,Mù tạt vàng,N19
+NL704,Lá sả tươi,N19
+NL727,mắm ruốc,N19
+NL648,Mắm tôm,N19
+NL622,Mì trứng,N10
+NL63477,Hạt quinoa,N02
+NL635,Bánh canh bột lọc,N02
+NL631,Sợi phở,N10
+NL659,Mì soba,N10
+NL664,Bánh ướt,N10
+NL687,Mì Udon,N10
+NL641,Củ thì là,N03
+NL640,Thịt cua càng cúm,N21
+NL600,Gạch cua,N21
+NL660,Cồi điệp,N17
+NL722,Thịt hến,N17
+NL63324,Xúc xích xông khói,N02
+NL661,Rau húng quế,N08
+NL682,Thịt ức gà,N06
+NL70,Tôm khô,N04
+NL700,Mỡ phần,N02
+NL71,Mỡ heo,N09
+NL717,Mì tươi,N02
+NL719,Sữa chua,N02
+NL726,mỡ nước,N02
+NL730,Củ sắn,N03
+NL731,Lưỡi heo,N09
+NL732,Huyết heo,N09
+NL745,đồ chua,N02
+NL75,Giò sống,N02
+NL756,Mạch nha,N02
+NL759,Đẳng sâm,N02
+NL742,Bạch quả,N05
+NL83122,Súp miso,N19
+NL760,hoa hồi,N19
+NL853,Kimchi,N02
+NL831,Bắp nếp,N03
+NL89,Bí đỏ,N03
+NL766,Tương đen Hàn Quốc,N02
+NL772,muối tiêu chanh,N19
+NL773,Da heo,N09
+NL774,Tai heo,N09
+NL776,Mẻ,N02
+NL780,Củ sen,N03
+NL877,Ớt chuông,N05
+NL828,Cải ngọt,N08
+NL851,Bông so đũa,N08
+NL852,Bông súng,N08
+NL86,Lá dứa,N08
+NL786,quế,N19
+NL799,ớt,N19
+NL804,tương chua ngọt,N19
+NL896,Sữa đặc,N19
+NL790,Mắm tôm chua,N19
+NL886,Nấm mồi,N08
+NL849,Kiwi,N22
+NL911,Nho,N22
+NL761,thảo quả,N02
+NL796,Trứng muối,N02
+NL798,Bánh phở,N10
+NL810,Lá sen,N02
+NL820,đuôi,N02
+NL826,Tim heo,N09
+NL846,Gầu bò,N13
+NL860,Củ dền,N03
+NL867,Hạt mắc khén,N02
+NL868,Hạt dổi,N02
+NL872,Ba rọi heo,N09
+NL892,Bơ mè Tahini,N02
+NL903,Chà bông,N02
+NL907,Bánh gạo,N12
+NL913,Mứt cam,N02
+NL921,ngò om,N19
+NL916,Cá Diêu hồng,N01
+NL933,dầu đậu phộng,N19
+NL99441,Mì ramen,N19
+NL92,Bột năng,N02
+NL951,Hẹ,N19
+NL966,Lá khổ qua,N08
+NL917,Dọc mùng,N08
+NL935,Chuối chát,N08
+NL952,Lá cà ri,N08
+NL998,Hoa chuối,N08
+NL995,sa tế chay,N19
+NL996,chao,N19
+NL981,Bột cà ri,N19
+NL984,Sò lông,N17
+NL939,Kim chi củ cải,N03
+NL94,Phở sắn khô khoảng,N10
+NL947,Bơ mềm,N02
+NL955,Thịt cổ bò,N13
+NL956,Rau càng cua,N08
+NL965,Rau nhút,N08
+NL974,Bánh hỏi,N02
+NL989,bột cumin,N02
+NL991,Hoa Atiso,N02
+NL992,Thịt nạm bò,N13
